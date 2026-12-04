@@ -3,10 +3,32 @@
   <id>https://jactyle.github.io/data-tracker/</id>
   <title>Movie Tracker daily report</title>
   <subtitle>The biggest moves, and the films that appeared or disappeared, each day.</subtitle>
-  <updated>2026-12-03T00:00:00Z</updated>
+  <updated>2026-12-04T00:00:00Z</updated>
   <link rel="alternate" href="https://jactyle.github.io/data-tracker/"/>
   <link rel="self" type="application/atom+xml" href="https://jactyle.github.io/data-tracker/feed.xml"/>
   <author><name>Movie Tracker</name></author>
+  <entry>
+    <id>https://jactyle.github.io/data-tracker/#2026-12-04</id>
+    <title>Report for 2026-12-04</title>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <link rel="alternate" href="https://jactyle.github.io/data-tracker/"/>
+    <summary>10 moves, 0 appeared, 0 disappeared</summary>
+    <content type="text">Movie tracker report for 2026-12-04
+
+Biggest moves since the previous run:
+- Dune: Part Three (wikipedia): views 20,907 -&gt; 47,642 (+127.9%)
+- Inception (wikipedia): views 10,054 -&gt; 5,367 (-46.6%)
+- The Dark Knight (wikipedia): views 11,810 -&gt; 6,530 (-44.7%)
+- Interstellar (wikipedia): views 14,809 -&gt; 8,450 (-42.9%)
+- Joker (wikipedia): views 2,292 -&gt; 1,913 (-16.5%)
+- Spider-Man: Brand New Day (imdb): votes 405,258 -&gt; 406,172 (+0.2%)
+- The Odyssey (imdb): votes 607,485 -&gt; 608,648 (+0.2%)
+- Backrooms (imdb): votes 259,180 -&gt; 259,492 (+0.1%)
+- Obsession (imdb): votes 446,000 -&gt; 446,494 (+0.1%)
+- Michael (imdb): votes 203,034 -&gt; 203,214 (+0.1%)
+Appeared: none
+Disappeared: none</content>
+  </entry>
   <entry>
     <id>https://jactyle.github.io/data-tracker/#2026-12-03</id>
     <title>Report for 2026-12-03</title>

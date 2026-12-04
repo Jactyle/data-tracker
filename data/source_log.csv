@@ -35,3 +35,5 @@ date,run_time,source,ok,count,error
 2026-12-02,2026-12-02T12:27:41Z,wikipedia,true,18,
 2026-12-03,2026-12-03T16:33:33Z,imdb,true,24,
 2026-12-03,2026-12-03T16:33:33Z,wikipedia,true,18,
+2026-12-04,2026-12-04T21:59:59Z,imdb,true,24,
+2026-12-04,2026-12-04T21:59:59Z,wikipedia,true,18,
