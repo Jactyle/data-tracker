@@ -3,10 +3,28 @@
   <id>https://jactyle.github.io/data-tracker/</id>
   <title>Movie Tracker daily report</title>
   <subtitle>The biggest moves, and the films that appeared or disappeared, each day.</subtitle>
-  <updated>2026-12-08T00:00:00Z</updated>
+  <updated>2026-12-09T00:00:00Z</updated>
   <link rel="alternate" href="https://jactyle.github.io/data-tracker/"/>
   <link rel="self" type="application/atom+xml" href="https://jactyle.github.io/data-tracker/feed.xml"/>
   <author><name>Movie Tracker</name></author>
+  <entry>
+    <id>https://jactyle.github.io/data-tracker/#2026-12-09</id>
+    <title>Report for 2026-12-09</title>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <link rel="alternate" href="https://jactyle.github.io/data-tracker/"/>
+    <summary>5 moves, 0 appeared, 0 disappeared</summary>
+    <content type="text">Movie tracker report for 2026-12-09
+
+Biggest moves since the previous run:
+- Spider-Man: Brand New Day (imdb): votes 409,999 -&gt; 411,389 (+0.3%)
+- The Odyssey (imdb): votes 613,386 -&gt; 615,022 (+0.3%)
+- Obsession (imdb): votes 448,521 -&gt; 449,329 (+0.2%)
+- Backrooms (imdb): votes 260,624 -&gt; 261,081 (+0.2%)
+- Project Hail Mary (imdb): votes 617,991 -&gt; 618,896 (+0.1%)
+Appeared: none
+Disappeared: none
+Note: wikipedia returned no data today, so it was not compared.</content>
+  </entry>
   <entry>
     <id>https://jactyle.github.io/data-tracker/#2026-12-08</id>
     <title>Report for 2026-12-08</title>
