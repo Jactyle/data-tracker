@@ -49,3 +49,5 @@ date,run_time,source,ok,count,error
 2026-12-10,2026-12-10T05:02:34Z,wikipedia,false,0,SourceError: views for 20261209 are not published yet
 2026-12-11,2026-12-11T07:07:46Z,imdb,true,24,
 2026-12-11,2026-12-11T07:07:46Z,wikipedia,true,18,
+2026-12-12,2026-12-12T07:04:32Z,imdb,true,24,
+2026-12-12,2026-12-12T07:04:32Z,wikipedia,true,18,
