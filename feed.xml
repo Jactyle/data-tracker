@@ -3,10 +3,32 @@
   <id>https://jactyle.github.io/data-tracker/</id>
   <title>Movie Tracker daily report</title>
   <subtitle>The biggest moves, and the films that appeared or disappeared, each day.</subtitle>
-  <updated>2026-12-12T00:00:00Z</updated>
+  <updated>2026-12-13T00:00:00Z</updated>
   <link rel="alternate" href="https://jactyle.github.io/data-tracker/"/>
   <link rel="self" type="application/atom+xml" href="https://jactyle.github.io/data-tracker/feed.xml"/>
   <author><name>Movie Tracker</name></author>
+  <entry>
+    <id>https://jactyle.github.io/data-tracker/#2026-12-13</id>
+    <title>Report for 2026-12-13</title>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <link rel="alternate" href="https://jactyle.github.io/data-tracker/"/>
+    <summary>10 moves, 0 appeared, 0 disappeared</summary>
+    <content type="text">Movie tracker report for 2026-12-13
+
+Biggest moves since the previous run:
+- Titanic (wikipedia): views 3,993 -&gt; 6,031 (+51.0%)
+- Oppenheimer (wikipedia): views 8,497 -&gt; 5,382 (-36.7%)
+- The Godfather (wikipedia): views 4,738 -&gt; 6,460 (+36.3%)
+- The Dark Knight (wikipedia): views 3,806 -&gt; 4,972 (+30.6%)
+- Parasite (wikipedia): views 2,203 -&gt; 2,841 (+29.0%)
+- Spider-Man: Brand New Day (imdb): votes 414,301 -&gt; 416,239 (+0.5%)
+- The Odyssey (imdb): votes 618,336 -&gt; 620,686 (+0.4%)
+- Obsession (imdb): votes 451,149 -&gt; 452,448 (+0.3%)
+- Backrooms (imdb): votes 262,102 -&gt; 262,851 (+0.3%)
+- Project Hail Mary (imdb): votes 620,918 -&gt; 622,421 (+0.2%)
+Appeared: none
+Disappeared: none</content>
+  </entry>
   <entry>
     <id>https://jactyle.github.io/data-tracker/#2026-12-12</id>
     <title>Report for 2026-12-12</title>
