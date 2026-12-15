@@ -3,10 +3,32 @@
   <id>https://jactyle.github.io/data-tracker/</id>
   <title>Movie Tracker daily report</title>
   <subtitle>The biggest moves, and the films that appeared or disappeared, each day.</subtitle>
-  <updated>2026-12-14T00:00:00Z</updated>
+  <updated>2026-12-15T00:00:00Z</updated>
   <link rel="alternate" href="https://jactyle.github.io/data-tracker/"/>
   <link rel="self" type="application/atom+xml" href="https://jactyle.github.io/data-tracker/feed.xml"/>
   <author><name>Movie Tracker</name></author>
+  <entry>
+    <id>https://jactyle.github.io/data-tracker/#2026-12-15</id>
+    <title>Report for 2026-12-15</title>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <link rel="alternate" href="https://jactyle.github.io/data-tracker/"/>
+    <summary>10 moves, 0 appeared, 0 disappeared</summary>
+    <content type="text">Movie tracker report for 2026-12-15
+
+Biggest moves since the previous run:
+- Avengers: Doomsday (wikipedia): views 134,678 -&gt; 193,043 (+43.3%)
+- The Dark Knight (wikipedia): views 4,984 -&gt; 3,907 (-21.6%)
+- Barbie (wikipedia): views 3,175 -&gt; 2,614 (-17.7%)
+- Dune: Part Three (wikipedia): views 57,366 -&gt; 67,225 (+17.2%)
+- Zootopia 2 (wikipedia): views 3,293 -&gt; 2,767 (-16.0%)
+- Spider-Man: Brand New Day (imdb): votes 417,731 -&gt; 419,761 (+0.5%)
+- The Odyssey (imdb): votes 622,526 -&gt; 625,108 (+0.4%)
+- Obsession (imdb): votes 453,347 -&gt; 454,656 (+0.3%)
+- Backrooms (imdb): votes 263,423 -&gt; 264,151 (+0.3%)
+- Project Hail Mary (imdb): votes 623,487 -&gt; 625,038 (+0.2%)
+Appeared: none
+Disappeared: none</content>
+  </entry>
   <entry>
     <id>https://jactyle.github.io/data-tracker/#2026-12-14</id>
     <title>Report for 2026-12-14</title>
