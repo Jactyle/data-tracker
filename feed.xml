@@ -3,10 +3,32 @@
   <id>https://jactyle.github.io/data-tracker/</id>
   <title>Movie Tracker daily report</title>
   <subtitle>The biggest moves, and the films that appeared or disappeared, each day.</subtitle>
-  <updated>2026-12-15T00:00:00Z</updated>
+  <updated>2026-12-16T00:00:00Z</updated>
   <link rel="alternate" href="https://jactyle.github.io/data-tracker/"/>
   <link rel="self" type="application/atom+xml" href="https://jactyle.github.io/data-tracker/feed.xml"/>
   <author><name>Movie Tracker</name></author>
+  <entry>
+    <id>https://jactyle.github.io/data-tracker/#2026-12-16</id>
+    <title>Report for 2026-12-16</title>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <link rel="alternate" href="https://jactyle.github.io/data-tracker/"/>
+    <summary>10 moves, 0 appeared, 0 disappeared</summary>
+    <content type="text">Movie tracker report for 2026-12-16
+
+Biggest moves since the previous run:
+- Avengers: Doomsday (wikipedia): views 193,043 -&gt; 595,017 (+208.2%)
+- Dune: Part Three (wikipedia): views 67,225 -&gt; 106,709 (+58.7%)
+- Barbie (wikipedia): views 2,614 -&gt; 3,325 (+27.2%)
+- The Godfather (wikipedia): views 6,725 -&gt; 5,621 (-16.4%)
+- Inception (wikipedia): views 3,454 -&gt; 3,930 (+13.8%)
+- Spider-Man: Brand New Day (imdb): votes 419,761 -&gt; 420,326 (+0.1%)
+- The Odyssey (imdb): votes 625,108 -&gt; 625,739 (+0.1%)
+- The Fantastic Four: First Steps (imdb): votes 306,985 -&gt; 307,271 (+0.1%)
+- Thunderbolts* (imdb): votes 320,500 -&gt; 320,785 (+0.1%)
+- Backrooms (imdb): votes 264,151 -&gt; 264,361 (+0.1%)
+Appeared: none
+Disappeared: none</content>
+  </entry>
   <entry>
     <id>https://jactyle.github.io/data-tracker/#2026-12-15</id>
     <title>Report for 2026-12-15</title>
