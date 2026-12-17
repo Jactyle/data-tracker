@@ -3,10 +3,32 @@
   <id>https://jactyle.github.io/data-tracker/</id>
   <title>Movie Tracker daily report</title>
   <subtitle>The biggest moves, and the films that appeared or disappeared, each day.</subtitle>
-  <updated>2026-12-16T00:00:00Z</updated>
+  <updated>2026-12-17T00:00:00Z</updated>
   <link rel="alternate" href="https://jactyle.github.io/data-tracker/"/>
   <link rel="self" type="application/atom+xml" href="https://jactyle.github.io/data-tracker/feed.xml"/>
   <author><name>Movie Tracker</name></author>
+  <entry>
+    <id>https://jactyle.github.io/data-tracker/#2026-12-17</id>
+    <title>Report for 2026-12-17</title>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <link rel="alternate" href="https://jactyle.github.io/data-tracker/"/>
+    <summary>10 moves, 0 appeared, 0 disappeared</summary>
+    <content type="text">Movie tracker report for 2026-12-17
+
+Biggest moves since the previous run:
+- Avengers: Doomsday (wikipedia): views 595,017 -&gt; 1,499,071 (+151.9%)
+- Dune: Part Three (wikipedia): views 106,709 -&gt; 188,172 (+76.3%)
+- Barbie (wikipedia): views 3,325 -&gt; 4,048 (+21.7%)
+- Inception (wikipedia): views 3,930 -&gt; 3,084 (-21.5%)
+- Oppenheimer (wikipedia): views 5,389 -&gt; 6,277 (+16.5%)
+- Spider-Man: Brand New Day (imdb): votes 420,898 -&gt; 422,343 (+0.3%)
+- Thunderbolts* (imdb): votes 320,925 -&gt; 321,624 (+0.2%)
+- The Fantastic Four: First Steps (imdb): votes 307,528 -&gt; 308,171 (+0.2%)
+- Obsession (imdb): votes 455,313 -&gt; 456,061 (+0.2%)
+- The Odyssey (imdb): votes 626,304 -&gt; 627,302 (+0.2%)
+Appeared: none
+Disappeared: none</content>
+  </entry>
   <entry>
     <id>https://jactyle.github.io/data-tracker/#2026-12-16</id>
     <title>Report for 2026-12-16</title>
@@ -632,20 +654,5 @@ Biggest moves since the previous run:
 - Project Hail Mary (imdb): votes 601,557 -&gt; 602,471 (+0.2%)
 Appeared: none
 Disappeared: none</content>
-  </entry>
-  <entry>
-    <id>https://jactyle.github.io/data-tracker/#2026-11-14</id>
-    <title>Report for 2026-11-14</title>
-    <updated>2026-11-14T00:00:00Z</updated>
-    <link rel="alternate" href="https://jactyle.github.io/data-tracker/"/>
-    <summary>0 moves, 0 appeared, 0 disappeared</summary>
-    <content type="text">Movie tracker report for 2026-11-14
-
-Biggest moves since the previous run:
-- none
-Appeared: none
-Disappeared: none
-Note: imdb has no earlier run yet, so there is nothing to compare.
-Note: wikipedia has no earlier run yet, so there is nothing to compare.</content>
   </entry>
 </feed>
