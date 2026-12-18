@@ -3,10 +3,32 @@
   <id>https://jactyle.github.io/data-tracker/</id>
   <title>Movie Tracker daily report</title>
   <subtitle>The biggest moves, and the films that appeared or disappeared, each day.</subtitle>
-  <updated>2026-12-17T00:00:00Z</updated>
+  <updated>2026-12-18T00:00:00Z</updated>
   <link rel="alternate" href="https://jactyle.github.io/data-tracker/"/>
   <link rel="self" type="application/atom+xml" href="https://jactyle.github.io/data-tracker/feed.xml"/>
   <author><name>Movie Tracker</name></author>
+  <entry>
+    <id>https://jactyle.github.io/data-tracker/#2026-12-18</id>
+    <title>Report for 2026-12-18</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <link rel="alternate" href="https://jactyle.github.io/data-tracker/"/>
+    <summary>10 moves, 0 appeared, 0 disappeared</summary>
+    <content type="text">Movie tracker report for 2026-12-18
+
+Biggest moves since the previous run:
+- Parasite (wikipedia): views 2,208 -&gt; 2,491 (+12.8%)
+- Spider-Man: Across the Spider-Verse (wikipedia): views 4,221 -&gt; 4,732 (+12.1%)
+- Joker (wikipedia): views 2,183 -&gt; 1,957 (-10.4%)
+- Toy Story 5 (wikipedia): views 3,908 -&gt; 3,558 (-9.0%)
+- Avengers: Doomsday (wikipedia): views 1,499,071 -&gt; 1,370,914 (-8.5%)
+- Spider-Man: Brand New Day (imdb): votes 422,343 -&gt; 424,516 (+0.5%)
+- The Odyssey (imdb): votes 627,302 -&gt; 629,205 (+0.3%)
+- Thunderbolts* (imdb): votes 321,624 -&gt; 322,419 (+0.2%)
+- The Fantastic Four: First Steps (imdb): votes 308,171 -&gt; 308,932 (+0.2%)
+- Obsession (imdb): votes 456,061 -&gt; 456,869 (+0.2%)
+Appeared: none
+Disappeared: none</content>
+  </entry>
   <entry>
     <id>https://jactyle.github.io/data-tracker/#2026-12-17</id>
     <title>Report for 2026-12-17</title>
@@ -630,28 +652,6 @@ Biggest moves since the previous run:
 - Spider-Man: Brand New Day (imdb): votes 386,267 -&gt; 387,455 (+0.3%)
 - Obsession (imdb): votes 431,919 -&gt; 432,762 (+0.2%)
 - Project Hail Mary (imdb): votes 602,471 -&gt; 603,533 (+0.2%)
-Appeared: none
-Disappeared: none</content>
-  </entry>
-  <entry>
-    <id>https://jactyle.github.io/data-tracker/#2026-11-15</id>
-    <title>Report for 2026-11-15</title>
-    <updated>2026-11-15T00:00:00Z</updated>
-    <link rel="alternate" href="https://jactyle.github.io/data-tracker/"/>
-    <summary>10 moves, 0 appeared, 0 disappeared</summary>
-    <content type="text">Movie tracker report for 2026-11-15
-
-Biggest moves since the previous run:
-- The Godfather (wikipedia): views 4,682 -&gt; 6,148 (+31.3%)
-- Toy Story 5 (wikipedia): views 4,427 -&gt; 5,732 (+29.5%)
-- Wicked: For Good (wikipedia): views 1,484 -&gt; 1,840 (+24.0%)
-- Inception (wikipedia): views 4,581 -&gt; 5,502 (+20.1%)
-- Oppenheimer (wikipedia): views 5,129 -&gt; 6,029 (+17.5%)
-- The Odyssey (imdb): votes 563,721 -&gt; 566,637 (+0.5%)
-- Spider-Man: Brand New Day (imdb): votes 385,252 -&gt; 386,267 (+0.3%)
-- Backrooms (imdb): votes 250,547 -&gt; 251,171 (+0.2%)
-- Obsession (imdb): votes 431,052 -&gt; 431,919 (+0.2%)
-- Project Hail Mary (imdb): votes 601,557 -&gt; 602,471 (+0.2%)
 Appeared: none
 Disappeared: none</content>
   </entry>
