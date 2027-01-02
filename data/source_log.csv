@@ -91,3 +91,5 @@ date,run_time,source,ok,count,error
 2026-12-31,2026-12-31T20:55:12Z,wikipedia,true,18,
 2027-01-01,2027-01-01T21:19:50Z,imdb,true,24,
 2027-01-01,2027-01-01T21:19:50Z,wikipedia,true,18,
+2027-01-02,2027-01-02T19:25:23Z,imdb,true,24,
+2027-01-02,2027-01-02T19:25:23Z,wikipedia,true,18,
